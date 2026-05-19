@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-etl-monitoring-pipeline"
+version = "1.0.0"
+description = "Batch ETL pipeline with validation, quarantine, SQLite loading, and operational run metrics."
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

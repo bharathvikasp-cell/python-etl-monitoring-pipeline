@@ -1,0 +1,6 @@
+order_id,customer_id,amount,status,region,ordered_at
+1001,C100,125.50,paid,south,2026-05-19T10:00:00
+1002,C101,84.25,pending,west,2026-05-19T10:05:00
+1003,C102,,paid,east,2026-05-19T10:10:00
+1004,C103,45.00,refunded,north,2026-05-19T10:15:00
+1005,C104,220.40,paid,south,2026-05-19T10:20:00
